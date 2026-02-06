@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PromptVault — Mini SaaS for Prompt Selling</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <h1>PromptVault</h1>
+      <button id="subscriptionBtn" class="btn-primary">Upgrade to Pro</button>
+    </nav>
+    <div class="hero-content">
+      <p class="badge">Mini SaaS for AI Prompt Selling</p>
+      <h2>Host, protect, and sell your best prompts in minutes.</h2>
+      <p>
+        Designed for creators who want recurring revenue. Upload premium prompts,
+        restrict copy access, and monetize through subscriptions.
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h3>Creator Dashboard</h3>
+      <p>Host your prompt packs and manage what subscribers can view.</p>
+      <form id="promptForm">
+        <label>
+          Prompt title
+          <input id="title" type="text" placeholder="e.g. Viral LinkedIn Hook Pack" required />
+        </label>
+        <label>
+          Prompt content
+          <textarea id="content" rows="5" placeholder="Paste your premium prompt..." required></textarea>
+        </label>
+        <button type="submit" class="btn-primary">Add prompt</button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="section-header">
+        <h3>Your Prompt Library</h3>
+        <span id="planBadge" class="plan free">Free plan</span>
+      </div>
+      <p>Free users can preview snippets. Subscribers can reveal full content.</p>
+      <ul id="promptList" class="prompt-list"></ul>
+    </section>
+
+    <section class="panel pricing">
+      <h3>Subscription</h3>
+      <p>Turn one-time prompt sales into monthly recurring revenue.</p>
+      <div class="price-card">
+        <h4>Pro Creator</h4>
+        <p class="price">$19<span>/month</span></p>
+        <ul>
+          <li>Unlimited prompt hosting</li>
+          <li>Anti-copy protection layer</li>
+          <li>Subscriber-only full prompt reveal</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="checkoutModal">
+    <h3>Subscribe to Pro Creator</h3>
+    <p>This demo simulates a successful recurring subscription checkout.</p>
+    <div class="dialog-actions">
+      <button id="confirmUpgrade" class="btn-primary">Confirm subscription</button>
+      <button id="closeModal" class="btn-secondary">Cancel</button>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
